@@ -30,7 +30,7 @@ Users added as members to a namespace can also publish/modify the TypeDefinition
 }
 ```
  - The Kevoree Grunt task for publishings has been updated (`"grunt-kevoree-registry": "^3.0.1"`) in order to communicate with the new registry's REST API.  
-In order for the task to authenticate itself, you will have to specify a [Kevoree config file](config.md)
+In order for the task to authenticate itself, you will have to specify a [Kevoree config file](/kevoree/kevoree-js/wiki/Kevoree-configuration-file)
 
 ### What does it change for the KevScript
 TypeDefinitions in v5.4.0+ are now part of a namespace. The de-facto namespace, if you do not specify one in your KevScript, it will be **kevoree**. If you want to specify another one (ie. **mynamespace**) you will have to prepend your TypeDefinition name with: `mynamespace.`
