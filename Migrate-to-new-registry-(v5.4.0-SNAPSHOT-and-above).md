@@ -1,6 +1,6 @@
 ### Migrate to new registry (v5.4.0+)
 
-> We have found several issues related to the old registry that led us to rewrite a brand new registry. This new registry is not compatible with Kevoree versions `v5.4.0-SNAPSHOT` and above.
+> We have found several issues related to the old registry that led us to rewrite a brand new registry. This new registry is only compatible with Kevoree versions `v5.4.0-SNAPSHOT` and above.
 
 ### What about that new registry?
 The new registry replaces the old one at [https://registry.kevoree.org](https://registry.kevoree.org) and provides a REST API secured with OAuth2.  
